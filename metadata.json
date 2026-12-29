@@ -1,0 +1,6 @@
+{
+  "name": "Cabinet Dr Ahlam Asriri — Dermatologie & Médecine Esthétique",
+  "description": "Cabinet de dermatologie générale, esthétique, lasers médicaux et dermato-allergologie du Dr Ahlam Asriri à Casablanca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
